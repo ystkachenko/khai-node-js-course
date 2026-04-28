@@ -1,22 +1,25 @@
 {
-  "name": "khai-node-js-course",
+  "name": "nodejs-course",
   "version": "1.0.0",
-  "description": "Цей проєкт створено в межах курсу **\"Backend Development\"** у **ХАІ**.  \r Мета — навчитися працювати з Docker і налаштовувати Nginx як базовий веб-сервер.",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/ystkachenko/khai-node-js-course.git"
-  },
-  "author": "",
+  "description": "",
+  "main": "src/index.js",
+"scripts": {
+  "test": "echo \"Error: no test specified\" && exit 1",
+  "server": "node --watch src/index.js",
+  "migration:generate": "drizzle-kit generate",
+  "migration:push": "drizzle-kit push",
+  "migration:migrate": "drizzle-kit migrate",
+  "migration:studio": "drizzle-kit studio"
+},
+  "author": "Evhenii Tkashenko",
   "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/ystkachenko/khai-node-js-course/issues"
-  },
-  "homepage": "https://github.com/ystkachenko/khai-node-js-course#readme",
   "dependencies": {
-    "express": "^5.1.0"
+    "body-parser": "^1.20.3",
+    "drizzle-orm": "^0.45.2",
+    "express": "^4.21.2",
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.31.10"
   }
 }
